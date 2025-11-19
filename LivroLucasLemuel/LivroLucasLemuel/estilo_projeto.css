@@ -1,0 +1,20 @@
+.quadros {
+
+background-color: rgba(31, 50, 112, 0.03);
+
+width: 28%;
+
+border: 3px solid darkblue;
+
+padding: 1%; /* valor aplicado a todos os posicionamentos*/
+
+margin: 0 0 20px 2%; /* valor especificado para cada posicionamento*/
+
+float: left;
+
+}
+
+#visao {
+
+background-color: rgba(31, 50, 112, 0.3);
+}
